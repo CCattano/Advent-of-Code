@@ -42,7 +42,7 @@ public abstract class BasePuzzle(int year)
     /// <typeparam name="T"></typeparam>
     /// <returns></returns>
     protected string GetFormattedSolutionString<T>(T solution) => 
-        $"Year {_year}, {GetPaddedStr(Day, true, true)}, {GetPaddedStr(Part, false, true)} - Solution: {solution}";
+        $"\nYear {_year}, {GetPaddedStr(Day, true, true)}, {GetPaddedStr(Part, false, true)} - Solution: {solution}";
 
     private static string GetPaddedStr(int num, bool isDay, bool delimit = false) =>
         (isDay ? "Puzzle" : "Part") + (delimit ? " " : string.Empty) + $"{num}".PadLeft(2, '0');
