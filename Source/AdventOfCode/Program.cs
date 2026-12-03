@@ -3,7 +3,7 @@ using AdventOfCode.Puzzles._2023;
 using AdventOfCode.Puzzles._2026;
 
 const int year = 2026;
-const int day = 1;
+const int day = 2;
 const int part = 2;
 
 BasePuzzleYear puzzleYear = year switch
